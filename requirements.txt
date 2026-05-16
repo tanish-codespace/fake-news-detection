@@ -1,0 +1,10 @@
+streamlit>=1.28.0
+scikit-learn
+numpy
+pandas
+newspaper3k
+validators
+python-dateutil
+pickle5  # if needed for older pickle
+
+
